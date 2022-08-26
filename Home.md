@@ -10,7 +10,6 @@ The backend API for a school management system accessible by staff and students.
 * [Contributing](#contributing)
 * [License](#license)
 * [Contact](#contact)
-<br>
 
 ### Built With
 
