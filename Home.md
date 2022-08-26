@@ -41,7 +41,7 @@ including course selection, schedule generation, etc. This can be viewed in this
 To start off on this new set of features, I decided to tackle the largest and most complex problem, 
 schedule generation. This algorithm generates a master timetable as well as updates the student schedule. 
 All the while keeping track of any errors for admins to handle personally. This can be found in `testing`,
-The [schedule generation](/test/scheduleGenerator) file is of the latest version, version 3. Though this has 
+The [schedule generation](https://github.com/SowinskiBraeden/school-management-api/tree/master/test/scheduleGenerator) file is of the latest version, version 3. Though this has 
 been moved to its own [repository](https://github.com/SowinskiBraeden/schedule-generator).
 
 ## Related Work
@@ -106,13 +106,13 @@ The systems is easy to start and your local machine. Eliminating any long unforg
 
 The usage for this API is in the name, school management, it's not an easy task in the areas I live near. Overcrowded schools are far too common and the need for a better school management system is there. The current systems issued by the government work but are poor and outdated.
 
-To see a full list of features and how to use the system, read the [documentation](DOCUMENTATION.md)
+To see a full list of features and how to use the system, read the [documentation](API-Documentation)
 
 
 <!-- CONTRIBUTING -->
 ## Contributing
 
-Please refer to [CONTRIBUTING](CONTRIBUTING.md) for contributing to the project.
+Please refer to [CONTRIBUTING](Contributing) for contributing to the project.
 
 
 
