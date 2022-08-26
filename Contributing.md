@@ -1,4 +1,4 @@
-This is a copy of the following [CONTRIBUTING.md](https://github.com/SowinskiBraeden/school-management-api/blob/master/CONTRIBUTING.md)
+This is a copy of the following: [CONTRIBUTING.md](https://github.com/SowinskiBraeden/school-management-api/blob/master/CONTRIBUTING.md)
 
 <!-- CONTRIBUTING -->
 ## Contributing
