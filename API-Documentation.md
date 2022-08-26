@@ -1,5 +1,5 @@
 This is a copy of the documentation from the following:
-[DOCUMENTATION.md](https://github.com/SowinskiBraeden/school-management-api/DOCUMENTATION.md)
+[DOCUMENTATION.md](https://github.com/SowinskiBraeden/school-management-api/blob/master/DOCUMENTATION.md)
 
 # School Management API Documentation
 
