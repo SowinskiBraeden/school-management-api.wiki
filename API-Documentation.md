@@ -111,11 +111,11 @@ The School Management API Documentation, defining all functions and their purpos
     Upon running the system for the first time, you will be prompted to create an admin.
     In order to perform many actions with the API, an Admin account is required. You will be prompted to create your default admin account seen below...
     
-    ![init](previews/init.png)
+    ![init](https://github.com/SowinskiBraeden/school-management-api/blob/master/previews/init.png)
     
     Upon completing the initial setup and creating your default administrator for the system, it is ready to use and this box will appear below, displaying basic system details seen below...
     
-    ![running](previews/running.png)
+    ![running](https://github.com/SowinskiBraeden/school-management-api/blob/master/previews/running.png)
     
 <br>
 
