@@ -1,4 +1,4 @@
-This is a copy of the README from the following: [README.md](https://github.com/SowinskiBraeden/school-management-api/blob/master/README.md)
+This is a copy from the following: [README.md](https://github.com/SowinskiBraeden/school-management-api/blob/master/README.md)
 
 # School Management API [![GoLang](https://pkg.go.dev/badge/golang.org/x/example.svg)](https://go.dev/)
 
