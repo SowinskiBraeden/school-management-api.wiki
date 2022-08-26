@@ -119,7 +119,7 @@ Please refer to [CONTRIBUTING](Contributing) for contributing to the project.
 <!-- LICENSE -->
 ## License
 
-Distributed under the MIT License. See [LICENSE](LICENSE) for more information.
+Distributed under the MIT License. See [LICENSE](https://github.com/SowinskiBraeden/school-management-api/blob/master/LICENSE) for more information.
 
 
 <!-- CONTACT -->
