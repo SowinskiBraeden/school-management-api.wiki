@@ -11,7 +11,6 @@ The backend API for a school management system accessible by staff and students.
 * [License](#license)
 * [Contact](#contact)
 <br>
-<br>
 
 ### Built With
 
